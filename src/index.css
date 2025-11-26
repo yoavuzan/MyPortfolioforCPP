@@ -1,0 +1,128 @@
+/* --- Reset בסיסי --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --- גוף האתר --- */
+html, body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(45deg, #b3a7dc, #45648a);
+  color: #fff;
+  width: 100%;
+  line-height: 1.6;
+}
+
+/* --- קישורים --- */
+a {
+  color: #ffd700;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #ffff00;
+}
+
+/* --- קונטיינר --- */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* --- סקשנים --- */
+section {
+  padding: 80px 0;
+}
+
+/* --- כותרות --- */
+h1 {
+  font-size: 4rem;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* --- פסקאות --- */
+p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+/* --- רשימות --- */
+ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 20px;
+}
+
+li::before {
+  content: "•";
+  color: #ffd700;
+  position: absolute;
+  left: 0;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+/* --- כפתורים --- */
+button {
+  background-color: #fff;
+  color: #6e44ff;
+  border: none;
+  padding: 12px 25px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #ffd700;
+  color: #6e44ff;
+  transform: scale(1.05);
+}
+
+/* --- חלקי Header, Contact --- */
+section[style*="text-align: center"] a {
+  margin-right: 15px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: transform 0.3s ease;
+}
+
+section[style*="text-align: center"] a:hover {
+  transform: translateY(-3px);
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 3rem;
+  }
+  h2 {
+    font-size: 2rem;
+  }
+  p, li {
+    font-size: 1rem;
+  }
+}

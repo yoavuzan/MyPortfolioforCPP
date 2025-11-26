@@ -1,0 +1,59 @@
+.education-slider-container {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto; /* מרכז את הסליידר */
+  padding: 0; /* מסיר רווחים מיותרים */
+  box-sizing: border-box;
+}
+
+/* מבטל רווח ברירת מחדל של Swiper */
+.swiper {
+  margin-bottom: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+/* עיצוב כל שקופית */
+.education-slide {
+  padding: 20px;
+  border: 1px solid #070707ff;
+  border-radius: 10px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.education-slide img {
+  width: 40%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.education-slide h3 {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  color: white;
+}
+
+.education-slide p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #ccc;
+}
+
+/* כפתור סילבוס */
+.education-slide a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #3a84c4;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.education-slide a:hover {
+  background-color: #4a2ca0;
+}
